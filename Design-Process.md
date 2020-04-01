@@ -55,11 +55,15 @@ Based on the MVP we defined requirements in the form of user stories and priorit
 
 ## Mockups
 The picture below shows a possible design of the overview rating. The mock-up displays the detail view of a higher education institution including the rating of it. So if a user selects the HTW Berlin on the map in the left sidebar the details about the University appear.
+
 ![Overview Rating](https://user-images.githubusercontent.com/22854529/78129804-73db2400-7418-11ea-96c5-bd22ca00d214.png)
+
 In addition, the user can see the accumulated TIN_INCLUSITIVITY rate and some ratings from other users. The view also offers the feature of adding a new rating. 
 
 Clicking on the rate this institution-button would lead to a pop-up introducing the rating as presented in the picture below.
+
 ![Add Rating](https://user-images.githubusercontent.com/22854529/78129891-95d4a680-7418-11ea-9801-c73be7dd9822.png)
-The user has the possibility to leave an overall comment about the institution or start the survey. Starting the survey would lead to catalogue of question that the user can answer by giving a number of starts from 0-5 and/or just leave a comment about the question
+
+The user has the possibility to leave an overall comment about the institution or start the survey. Starting the survey would lead to a catalogue of questions that the user can answer by giving a number of starts from 0-5 and/or leaving a comment about the question.
 
 
