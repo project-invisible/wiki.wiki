@@ -15,7 +15,7 @@ Therefore the focus will be on documenting the current progress of development a
 
 # Architecture
 The following diagram shows the current software landscape with components from frontend, backend, the database and deployment. 
-
+![](Untitled Diagram.png)
 
 # User of the system
 The system will be mainly used by two user groups which can be divided into subgroups:
