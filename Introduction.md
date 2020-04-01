@@ -22,3 +22,13 @@ The system will be mainly used by two user groups which can be divided into subg
   * site / user admins 
   * moderators
   * technical admins
+
+# Security
+As the project will be openly accessible as a web page and there are few restrictions for user registration and content creation securing personal information as well as system information security is a major factor in the architecture. 
+Therefore the team trusted existing technology and software to ensure encryption and authentication.
+
+The prototype uses a basic authentication via username and password. Further architecture plans to use Spring Security with JWtokens to ensure a more sofisticated authentication process. An out-of-the-box user management solution like [Keycloak](https://www.keycloak.org/) would be also recommended. 
+Furthermore the usage of Springs cloud gateway is highly recommended and partly implemented as part of the prototype already. All request against the backend will go through the gateway which will authenticate / authorize (token check) and redirect for a collected watchpoint and gateway for the backend.
+
+# Requirements
+Specific requirements for the product will be displayed under the section for Contextual Design and the teams process throughout the method.
