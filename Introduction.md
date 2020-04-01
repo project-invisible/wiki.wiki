@@ -13,6 +13,10 @@ provides a robust system architecture and deployment strategy that will be the b
 This prototype is a work in progress and builds the foundation for future development and expansion.
 Therefore the focus will be on documenting the current progress of development and how to work with what is already implemented. The software architecture will be described in terms of technology, processes and integration to give a perspective on how the software will look like and what is currently implemented.
 
+# Architecture
+The following diagram shows the current software landscape with components from frontend, backend, the database and deployment. 
+
+
 # User of the system
 The system will be mainly used by two user groups which can be divided into subgroups:
 * normal web user
