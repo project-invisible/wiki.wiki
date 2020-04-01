@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome to IN_VISIBLE!
 > When we are denied expressing our identity and participating in education we become invisible. -Kamalanetra AJ C Hung
 
 The project [IN_VISIBLE](http://www.pineapplelaboratories.org/in_visible-project-blog/) was founded by Kamalanetra AJ C Hung. IN_VISIBLE stands for inclusion and visibility. The intention of the project to improve inclusion and visibility of marginalized groups such as transgender, non-binary and intersexual people and people of color at public spaces, institutions and services.
