@@ -14,7 +14,7 @@ Overall, it was very interesting to see how heterogen the user groups are so the
 ## Affinity Diagram
 With the data we gathered during the interviews and interpretation sessions we created an Affinity Diagram. The Affinity Diagram collects all the findings and insights we got from our users in a diagram that is hierarchically structured. The intention of an Affinity Diagram is to display and understand the situation the users are currently facing. The diagram also leaves room for questions and design ideas that came up during the process. These are marked with a DI  for design ideas and Q for questions.  
 
-![Affinity Diagram](C:\Users\Veronika Babic\Documents\IMI Master\3. Semester\IN_VISIBLE\AffinityDiagram.jpg)
+![AffinityDiagram](https://user-images.githubusercontent.com/22854529/78127620-cadefa00-7414-11ea-827a-2479c610b8d9.JPG)
 
 The yellow Post Its are actual quotes and statements from the user interviews. We grouped them content wise and formulated statements on the blue Post Its. The blue Post Its got yet again grouped and summarized as general statements written on the orange Post its. These general statements are: 
 1. I am aware of the many different interest groups and their needs concerning gender
@@ -33,16 +33,19 @@ The yellow Post Its are actual quotes and statements from the user interviews. W
 ## Wall Walk and Visioning
 In Contextual Design during the Visioning the team envisions the new workflow of the work of the users with the new system. In our case we have adapted this phase. We invited the clients and our professors and made a Wall Walk together. During the wall walk every participant got a stack of pink and purple sticky notes and a pen. On the pink sticky notes the participants individually added ideas and on the purple sticky notes they wrote possible obstacles and pitfalls. The ideas and pitfalls were sticked to the affinity diagram and when everybody was done we explained our notes to each other. 
 
-![Wall Walk and Visioning](C:\Users\Veronika Babic\Documents\IMI Master\3. Semester\IN_VISIBLE\Visioning.jgp)
+![Wall Walk and Visioning](https://user-images.githubusercontent.com/22854529/78127651-d7635280-7414-11ea-9b82-aae88cf15869.JPG)
 
 Then we gathered the most important ideas on one and the most important pitfalls on another poster. 
-![Hot Ideas and Holes](C:\Users\Veronika Babic\Documents\IMI Master\3. Semester\IN_VISIBLE\IdeasAndHoles.jpg)
+
+![Hot Ideas and Holes](https://user-images.githubusercontent.com/22854529/78127678-e2b67e00-7414-11ea-83d8-f1da0c9482a5.jpg)
+
 The main ideas that should be implemented in the prototype is to have a platform where transgender,intersexual and non-binary (TIN) people connect in order to exchange their experiences and support each other. The communication and behaviour on the platform is ruled by a Code of conduct that defines a respectful together and that can be user as a set of rules in case of inappropriate behavior. In addition, the platform should provide a ranking of universities in order to put pressure on them and it should be able to enter data in form of a group event such as a Mapathon in the system.
 One main pitfall that we discussed was the legal liability. We were asking ourselves who is responsible for the content generated on the platform. In addition we thought about the consequences of a user publishing the name of a professor that for example mistreated the user. So the question that we asked ourselves was when does sharing experiences turn into slander and who is responsible for that? How should we as the platform providers deal with that? These are questions we do not have an answer to yet. 
 
 ## MVP
 Integrated in the Visioning we defined the Minimal Viable Product (MVP) with one of our clients. The MVP describes what the first minimal version of the final product. By defining the MVP we prioritized the ideas from the Wall Walk which helped us formulate and prioritize requirements later on. 
 
-![MVP](C:\Users\Veronika Babic\Documents\IMI Master\3. Semester\IN_VISIBLE\MVP.jpg)
+![MVP](https://user-images.githubusercontent.com/22854529/78127716-f530b780-7414-11ea-8625-4386da250f6d.jpg)
+
 The MVP of the IN_VISIBLE prototype should contain a registration for users and admins that are maintaining the platform. The platform should provide an overview of the structure of a mapathon and a forum where users can connect and exchange their experiences. In addition during the project a rating system in order to rank higher education institutions should be conceptualized and implemented in the system so that users can enter data according to categories and the score.  It should be possible to add tags to the data entries so that they can be grouped or searched for. In addition, there should be a possibility as a user to write feedback to the admin to request changes for example regarding the rating system. The content in the system should be moderated by the administrators which means that inappropriate posts could be flagged or even deleted. 
 The data entries are made over an interactive map that maps the higher education institutions. Next to the layer of the institutions the prototype should provide a cultural layer where users can add a picture and a description about a culture. 
